@@ -506,7 +506,9 @@ Not every implementation specification has the same maturity or approval status.
 
 ## Current External Architecture Reference
 
-**Current:** [Athena Governance Architecture: Numeric Checklists, Individual Judgment, and Bounded AI Participation, Position Paper v0.5](./Athena_Position_Paper_v0.5_EN.pdf)  
+**Current distribution copy:** [Athena Governance Architecture: Numeric Checklists, Individual Judgment, and Bounded AI Participation, Position Paper v0.5](./Athena_Position_Paper_v0.5_EN_RightsMarked.pdf)  
+
+**Unaltered approved source PDF:** [Position Paper v0.5 (seven-page original)](./Athena_Position_Paper_v0.5_EN.pdf). The distribution copy adds copyright and source notices without rewriting the approved research text.
 Author-Approved External Edition, December 10, 2026. Original author: SungSoo In.
 
 **Historical:** [Athena Governance Architecture Position Paper v0.3](./Athena_Governance_Architecture_Position_Paper_v0.3.pdf)  
@@ -585,7 +587,7 @@ Contact: **kidssuin@gmail.com**
 
 # Rights, Attribution, and Commercial Licensing
 
-**© 2026 SungSoo In. All Rights Reserved** for new original copyrightable public material first released on or after December 12, 2026, unless specific file terms provide otherwise. This includes Position Paper v0.5. See [LICENSE](./LICENSE).
+**Copyright (c) 2026 SungSoo In. All Rights Reserved** for new original protected expression in the expressly designated Position Paper v0.5, subject to earlier valid permissions. The edition-specific policy applies regardless of the platform on which this edition first appeared. Future editions identify their own applicable terms. See [LICENSE](./LICENSE).
 
 Earlier materials, including the historical Position Paper v0.3 and previously licensed repository expression, retain the CC BY-NC-ND 4.0 permissions previously validly granted to them. Those earlier rights are explained in [LICENSE](./LICENSE).
 
