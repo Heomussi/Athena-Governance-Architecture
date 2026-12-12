@@ -1,15 +1,14 @@
 # Athena Governance Architecture
 
-**An AI Governance Architecture for Accountable Permission Before Consequential AI Output and Execution**
+**An Integrated AI Governance Architecture for Individual Judgment, Bounded AI Participation, and Runtime Oversight**
 
 > **Capability is not Permission.**
 
 **Current architecture line:** Athena Governance Architecture v0.3  
 **Status:** Independent research and architecture-development project  
-**Current public paper:** Position Paper v0.5, Author-Approved External Edition (December 10, 2026)  
-**Korean patent application:** 10-2026-0245764 (filed November 30, 2026; registration pending)
+**Current public Position Paper:** [v0.5, Author-Approved External Edition](./Athena_Position_Paper_v0.5.pdf) · December 10, 2026
 
-Athena Governance Architecture governs the transition from legitimate human or institutional **Authority** to bounded, case-specific AI **Permission** before consequential AI output or execution proceeds.
+Athena Governance Architecture combines numeric Domain-Specific Checklists, separate participant judgments and natural-language reasons, bounded AI participation, governance decision paths, human deliberation, Runtime Enforcement, and governed records and revision. Its **Authority → Permission** transition sets the bounds for consequential AI output and execution.
 
 Technical capability, model confidence, credentials, system access, prior success, or organizational convenience do not by themselves create substantive decision authority.
 
@@ -21,7 +20,7 @@ Athena is one integrated Governance Architecture. Its checklist evaluation, thre
 
 This repository preserves historical public documents and their publication history. The **current author-approved external Position Paper is v0.5** (December 10, 2026). **Athena Governance Architecture v0.3** is the architecture line and is a separate version designation from the Position Paper.
 
-The earlier Position Paper v0.3 remains available as a historical edition. Its earlier public license rights are preserved. The current Position Paper v0.5 provides the primary public explanation of the currently approved architecture-level design. A historical statement is not restored to the current design merely because it remains accessible.
+The earlier Position Paper v0.3 is retained in the [historical archive](./archive/). Its earlier public license rights are preserved. The current Position Paper v0.5 provides the primary public explanation of the currently approved architecture-level design. A historical statement is not restored to the current design merely because it remains accessible.
 
 ---
 
@@ -508,20 +507,17 @@ Not every implementation specification has the same maturity or approval status.
 
 **Current distribution copy:** [Athena Governance Architecture: Numeric Checklists, Individual Judgment, and Bounded AI Participation, Position Paper v0.5](./Athena_Position_Paper_v0.5.pdf)  
 
-**Unaltered approved source PDF:** [Position Paper v0.5 (seven-page original)](./Athena_Position_Paper_v0.5_EN.pdf). The distribution copy adds copyright and source notices without rewriting the approved research text.
+**Original provenance:** [Position Paper v0.5 (unaltered seven-page approved source)](./provenance/Athena_Position_Paper_v0.5_EN.pdf). The distribution copy adds copyright and source notices without rewriting the approved research text.
 Author-Approved External Edition, December 10, 2026. Original author: SungSoo In.
 
-**Historical:** [Athena Governance Architecture Position Paper v0.3](./Athena_Governance_Architecture_Position_Paper_v0.3.pdf)  
+**Historical archive:** [Athena Governance Architecture Position Paper v0.3](./archive/position-papers/Athena_Governance_Architecture_Position_Paper_v0.3.pdf)  
 Preserved for historical publication and provenance; earlier CC BY-NC-ND 4.0 permissions continue according to that license.
 
 **[Publication and Rights Record](./PUBLICATION_RECORD.md)** documents the editions, original file hashes, author attribution, and copyright policy applicable to each public edition.
 
-## Terminology Reference
+## Terminology and Document Status
 
-**Athena Governance Architecture v0.3 Terminology Sheet v0.2**  
-**Status: Public review draft; external publication pending user approval.**
-
-It should not be represented as an already published public standard or external Canon until that publication state changes through the applicable approval process.
+This public README and the author-approved Position Paper v0.5 use Athena's approved public terminology. Internal terminology sheets and working specifications retain their separate approval and publication statuses; an internal draft is not an additional public architecture definition.
 
 ## Internal Working Specifications
 
@@ -558,7 +554,7 @@ Current or recent activities include:
 - Expert Reviewer participation in the JRS AI-Assisted Records Validation Pilot;
 - participation in the AEGF Founding Circle;
 - engagement with the ITU Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA) preparation community; and
-- submission of **“Oversight Before Execution: Authority, Permission, and Risk-Proportionate Human Intervention in Athena Governance Architecture”** to the **AI CHAOS! Workshop at ACM HCOMP 2026**.
+- acceptance and remote presentation of **“Oversight Before Execution: Authority, Permission, and Risk-Proportionate Human Intervention in Athena Governance Architecture”** at the **AI CHAOS! Workshop at ACM HCOMP 2026** on September 27, 2026.
 
 Participation, submission, discussion, or membership does not imply endorsement, adoption, certification, or validation of Athena by the relevant organization.
 
@@ -591,7 +587,7 @@ Contact: **kidssuin@gmail.com**
 
 Earlier materials, including the historical Position Paper v0.3 and previously licensed repository expression, retain the CC BY-NC-ND 4.0 permissions previously validly granted to them. Those earlier rights are explained in [LICENSE](./LICENSE).
 
-The separate [Intellectual Property and Commercial Licensing Notice](./IP_NOTICE.md) identifies the Korean patent application (filed; registration pending), attribution, non-public materials, and opportunities for negotiated **non-exclusive IP licensing**. For inquiries, contact **kidssuin@gmail.com**.
+The separate [Intellectual Property and Commercial Licensing Notice](./IP_NOTICE.md) records verified IP information, author attribution, non-public materials, and licensing inquiries. For research or commercial discussions, contact **kidssuin@gmail.com**.
 
 ---
 

@@ -34,7 +34,7 @@ Position Paper v0.5, Author-Approved External Edition
 Author: SungSoo In | Document date: December 10, 2026
 
 - [Rights-noticed PDF for public distribution](./Athena_Position_Paper_v0.5.pdf)
-- [Unaltered seven-page author-approved source PDF](./Athena_Position_Paper_v0.5_EN.pdf)
+- [Unaltered seven-page author-approved source PDF](./provenance/Athena_Position_Paper_v0.5_EN.pdf)
 - [Version, integrity and licensing history](./PUBLICATION_RECORD.md)
 
 The rights-noticed distribution copy adds copyright and source

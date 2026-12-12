@@ -10,8 +10,8 @@ unaltered approved files, and copyright-noticed distribution copies.
 
 | Public work | Document / repository date | Status | Applicable notice |
 | --- | --- | --- | --- |
-| [Position Paper v0.3](./Athena_Governance_Architecture_Position_Paper_v0.3.pdf) | Repository commit August 8, 2026 | Historical public edition | Earlier CC BY-NC-ND 4.0 grant preserved |
-| [Position Paper v0.5, original PDF](./Athena_Position_Paper_v0.5_EN.pdf) | Author-approved document dated December 10, 2026; repository upload December 12, 2026 | Unaltered seven-page approved source | Original expression rights reserved subject to any earlier valid CC grants |
+| [Position Paper v0.3](./archive/position-papers/Athena_Governance_Architecture_Position_Paper_v0.3.pdf) | Repository commit August 8, 2026 | Historical public edition | Earlier CC BY-NC-ND 4.0 grant preserved |
+| [Position Paper v0.5, original PDF](./provenance/Athena_Position_Paper_v0.5_EN.pdf) | Author-approved document dated December 10, 2026; repository upload December 12, 2026 | Unaltered seven-page approved source | Original expression rights reserved subject to any earlier valid CC grants |
 | [Position Paper v0.5, rights-noticed PDF](./Athena_Position_Paper_v0.5.pdf) | Rights notice added December 12, 2026 | Current public distribution copy, eight pages | Copyright (c) 2026 SungSoo In; All Rights Reserved for new original expression, subject to earlier grants |
 
 ### Integrity identifiers
@@ -64,3 +64,15 @@ When referencing the current author-approved public research position,
 identify the full paper title, Position Paper v0.5, its document date,
 SungSoo In as author, and the source URL. Historical editions should
 retain their own titles, versions and dates.
+
+### Historical file locations and preservation
+
+Position Paper v0.3 was originally published at the repository root as
+`Athena_Governance_Architecture_Position_Paper_v0.3.pdf`. It was moved without altering its PDF bytes to
+`archive/position-papers/Athena_Governance_Architecture_Position_Paper_v0.3.pdf`. Its earlier publicly accessible file remains traceable
+through the [original publication commit](https://github.com/Heomussi/Athena-Governance-Architecture/blob/a10ed6d485b30aea70b2dc52697fc6b115d3ee5f/Athena_Governance_Architecture_Position_Paper_v0.3.pdf).
+
+The original approved seven-page Position Paper v0.5 is preserved at
+`provenance/Athena_Position_Paper_v0.5_EN.pdf`; the eight-page rights-noticed edition is the
+current root-level distribution copy. Relocation does not revoke
+previously granted CC permissions.
