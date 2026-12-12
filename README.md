@@ -512,6 +512,8 @@ Author-Approved External Edition, December 10, 2026. Original author: SungSoo In
 **Historical:** [Athena Governance Architecture Position Paper v0.3](./Athena_Governance_Architecture_Position_Paper_v0.3.pdf)  
 Preserved for historical publication and provenance; earlier CC BY-NC-ND 4.0 permissions continue according to that license.
 
+**[Publication and Rights Record](./PUBLICATION_RECORD.md)** documents the editions, original file hashes, author attribution, and copyright policy applicable to each public edition.
+
 ## Terminology Reference
 
 **Athena Governance Architecture v0.3 Terminology Sheet v0.2**  
