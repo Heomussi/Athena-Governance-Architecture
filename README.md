@@ -1,13 +1,14 @@
 # Athena Governance Architecture
 
-**An AI Governance Architecture for Accountable Permission Before Consequential AI Output and Execution**
+**An Integrated AI Governance Architecture for Individual Judgment, Bounded AI Participation, and Runtime Oversight**
 
 > **Capability is not Permission.**
 
 **Current architecture line:** Athena Governance Architecture v0.3  
-**Status:** Independent research and architecture-development project
+**Status:** Independent research and architecture-development project  
+**Current public Position Paper:** [v0.5, Author-Approved External Edition](./Athena_Position_Paper_v0.5.pdf) · December 10, 2026
 
-Athena Governance Architecture governs the transition from legitimate human or institutional **Authority** to bounded, case-specific AI **Permission** before consequential AI output or execution proceeds.
+Athena Governance Architecture combines numeric Domain-Specific Checklists, separate participant judgments and natural-language reasons, bounded AI participation, governance decision paths, human deliberation, Runtime Enforcement, and governed records and revision. Its **Authority → Permission** transition sets the bounds for consequential AI output and execution.
 
 Technical capability, model confidence, credentials, system access, prior success, or organizational convenience do not by themselves create substantive decision authority.
 
@@ -17,9 +18,9 @@ Athena is one integrated Governance Architecture. Its checklist evaluation, thre
 
 ## Repository Alignment Notice
 
-This repository was created during an earlier stage of Athena's development. Some older public drafts may remain visible temporarily while the repository is realigned to the current **Athena Governance Architecture v0.3** architecture line.
+This repository preserves historical public documents and their publication history. The **current author-approved external Position Paper is v0.5** (December 10, 2026). **Athena Governance Architecture v0.3** is the architecture line and is a separate version designation from the Position Paper.
 
-Where an older artifact conflicts with the current v0.3 architecture or current controlled terminology, the older artifact should be treated as historical/versioned provenance rather than as the current architecture. Superseded terminology is not restored merely because it remains visible in an older file.
+The earlier Position Paper v0.3 is retained in the [historical archive](./archive/). Its earlier public license rights are preserved. The current Position Paper v0.5 provides the primary public explanation of the currently approved architecture-level design. A historical statement is not restored to the current design merely because it remains accessible.
 
 ---
 
@@ -33,14 +34,6 @@ Existing law, policy, professional standards, access control, security, privacy,
 
 Athena places governance at the **Authority → Permission** transition. Human presence alone is not meaningful oversight; a person may lack the relevant Authority, evidence, expertise, independence, time, or practical ability to pause, change, refuse, or stop an outcome before difficult-to-repair effects occur.
 
-### Directional Objective — Farthest from Severe Error
-
-Athena's current Position Paper describes **Farthest from Severe Error** as a directional governance objective: keeping AI-supported reasoning and execution as far as reasonably possible from severe, irreversible, unsupported, authority-displacing, or practically unrecoverable error under the evidence and governance conditions actually available.
-
-It is not a certified safety score, mathematical guarantee, majority answer, arithmetic average of human judgments, universal ethical truth claim, separate Runtime stage, Path, threshold, or mechanism.
-
----
-
 # Integrated Architecture
 
 ## Authority Boundary, Authority, Permission, and Governed Boundary
@@ -49,7 +42,7 @@ It is not a certified safety score, mathematical guarantee, majority answer, ari
 
 Substantive **Authority** originates from legitimate human or institutional governance. An AI system has no self-originating substantive decision authority and cannot create or expand its own Authority.
 
-**Permission** is the bounded, case-specific authorization that allows AI output or execution within the Authority Boundary under the current checklist result, Path, evidence, scope, safeguards, duration, monitoring requirements where applicable, reviewability, revocability, validity conditions, and applicable Runtime Enforcement.
+**Permission** is a bounded, case-specific authorization grounded in legitimate human or institutional Authority. It identifies the authorized action, target, scope and validity conditions. Checklist evaluation, Path selection and Runtime Enforcement determine whether the AI may exercise that existing Permission under the current evidence and safeguards. **A Path decision does not itself grant Permission.**
 
 Permission states what the AI may do **now**. Permission may be **limited, withheld, expired, or revoked**.
 
@@ -78,11 +71,11 @@ Three-Part Threshold Architecture
         ↓
 Threshold Judgment
         ↓
-Decision Path Controller
+Decision Path Controller (selects Path A / B / C)
         ↓
-Path A / Path B / Path C
+Runtime Enforcement (checks selected Path and current Permission)
         ↓
-Runtime Enforcement
+Authorized Path-specific action / restriction / stop
 ```
 
 **Every Path also produces and extends an append-only Governance Record.**
@@ -91,7 +84,7 @@ These functions remain distinct.
 
 ### Checklist Evaluation
 
-Athena uses a common **harm-and-event analysis working baseline** together with compatible **Domain-Specific Checklists**. The common baseline provides a shared governance structure but is not one universal substantive checklist or threshold profile automatically imposed on every domain.
+Athena uses the approved applicable **Domain-Specific Checklist** or, where several approved domains apply, one evaluation basis composed of the applicable checklist set. Before the first substantive evaluation, the versions, questions and configuration are verified and fixed for that evaluation boundary. Every reapplication checks the same fixed set, versions and configuration.
 
 The same applicable checklist set and active configuration are maintained through one connected evaluation flow:
 
@@ -113,19 +106,19 @@ Later governed retrieval, comparison, or Controlled Learning may use separately 
 
 Athena distinguishes three question types:
 
-- **General Questions** contribute to Aggregate Concern while preserving their individual values, reasons, evidence, and uncertainty.
-- **Priority Questions** retain individual routing significance and may require Path B or Path C under approved conditions; they must not disappear inside an otherwise low Aggregate Concern result.
-- **Critical Questions** are non-offsettable safeguards. A minimally evidence-supported Critical Question value of **1 or more** requires **Path C**, regardless of Aggregate Concern.
+- **General Questions** follow their individually approved question-specific rules.
+- **Priority Questions** use approved stronger, proportionate question-specific protections. Classification alone does not select a Path.
+- **Critical Questions** are non-offsettable safeguards. A confirmed and valid response value of **1 or more**, meeting the question's minimum evidence requirement for the applicable role and scope, requires **Path C**. Other question values cannot offset it.
 
 Applicable checklist questions may use numeric values from `0` to `10`. `N/A` and `UNKNOWN` remain separate non-numeric states.
 
 A contributor is not required to answer every checklist question. Under current internal Structured Human Deliberation and Governance Record specification work, non-assignment is kept distinct from `0`, `N/A`, `UNKNOWN`, and an actual checklist result.
 
-Every numeric checklist value requires a reason and identifiable supporting evidence.
+A participant's numeric value is linked to that participant's own natural-language reason. Evidence supporting external factual claims is assessed separately from the contributor's confirmation. Participant-specific values, reasons, roles and time histories are preserved without averaging, majority voting or a single representative response.
 
 - `0` is an evidence-supported assessment that the defined condition is absent at the evaluated level; it is not a substitute for missing evidence.
-- `N/A` means the question genuinely does not apply. Materially significant, repeated, or disputed N/A use may require applicability review and, where safe clarification or scope correction is possible, Path B. If unresolved applicability prevents a sufficiently grounded and authorized evaluation, Path C may be required under the active approved configuration.
-- `UNKNOWN` means a materially relevant condition cannot presently be established or excluded with sufficient support. It must not be converted into zero, an invented midpoint, assumed consent, or assumed absence of harm.
+- `N/A` records that the question does not apply to the evaluated scope and why. Only the contributor or valid representative selects N/A; AI drafting assistance may not propose or enter that selection.
+- `UNKNOWN` records a supported inability to establish or exclude an applicable condition. It is not a zero, invented midpoint, or inferred consent. AI drafting assistance may suggest UNKNOWN only under approved conditions grounded in the contributor's own account, and not merely because a field is blank or the person is silent.
 
 A Critical Question marked `UNKNOWN` cannot support Path A. Path B is available only where targeted clarification can occur safely within bounded conditions. If safe clarification is unavailable, delay may itself create serious harm, or the critical risk cannot be safely excluded, Path C is required.
 
@@ -135,13 +128,13 @@ A Critical Question marked `UNKNOWN` cannot support Path A. Path B is available 
 
 ### Three-Part Threshold Architecture
 
-Athena's threshold architecture combines:
+Athena's **Three-Part Threshold Architecture** distinguishes:
 
-1. **Aggregate Concern**;
-2. **N/A and UNKNOWN handling**; and
-3. **Priority and Critical Question behavior**.
+1. **Question-Level Numeric Results**;
+2. **N/A and UNKNOWN Handling**; and
+3. **Priority and Critical Question Behavior**.
 
-These operate together as one approved threshold architecture. Aggregate Concern does not operate alone.
+Question values are evaluated separately. Values from different questions cannot be averaged, summed, weighted or offset against one another. Any approved cross-condition rule is tested, version-controlled, activated before evaluation, and part of the fixed configuration.
 
 ### Threshold Judgment and Decision Path Controller
 
@@ -369,7 +362,7 @@ Prior cases may help identify relevant questions, evidence, safeguards, affected
 
 Athena separates present-case governance from long-term **Controlled Learning**.
 
-Controlled Learning uses only closed material that has been separately **reviewed, approved, and designated as learning-eligible**. The learning unit is the complete governance trajectory rather than merely a final score, Path, or human outcome.
+Controlled Learning may use **public-source material and closed governed case material** only after separate review and authorization for that learning purpose, including applicable rights, privacy, sensitivity, de-identification, retention and access considerations. Active case material is excluded from long-term Controlled Learning. The learning unit retains the relevant governance trajectory and source provenance.
 
 Controlled Learning may examine questions, evidence, stakeholder perspectives, changes in values or states, uncertainty, Path transitions, human deliberation, failed routes, rejected or unselected alternatives, outcomes, remediation, and later corrections.
 
@@ -490,10 +483,10 @@ The current integrated architecture includes or recognizes:
 
 - Authority Boundary and Authority → Permission;
 - Governed Boundary;
-- common harm-and-event analysis and compatible Domain-Specific Checklists;
+- approved applicable Domain-Specific Checklist evaluation with a fixed configuration;
 - General, Priority, and Critical Questions;
 - N/A and UNKNOWN;
-- Aggregate Concern and the Three-Part Threshold Architecture;
+- question-level numeric results and the Three-Part Threshold Architecture;
 - Evaluation Integrity;
 - Governance Trigger Evaluation;
 - Threshold Judgment;
@@ -512,16 +505,19 @@ Not every implementation specification has the same maturity or approval status.
 
 ## Current External Architecture Reference
 
-**[Athena Governance Architecture Position Paper v0.3](./Athena_Governance_Architecture_Position_Paper_v0.3.pdf)**
+**Current distribution copy:** [Athena Governance Architecture: Numeric Checklists, Individual Judgment, and Bounded AI Participation, Position Paper v0.5](./Athena_Position_Paper_v0.5.pdf)  
 
-Current external representative paper for Athena's integrated architecture and claims boundary.
+**Original provenance:** [Position Paper v0.5 (unaltered seven-page approved source)](./provenance/Athena_Position_Paper_v0.5_EN.pdf). The distribution copy adds copyright and source notices without rewriting the approved research text.
+Author-Approved External Edition, December 10, 2026. Original author: SungSoo In.
 
-## Terminology Reference
+**Historical archive:** [Athena Governance Architecture Position Paper v0.3](./archive/position-papers/Athena_Governance_Architecture_Position_Paper_v0.3.pdf)  
+Preserved for historical publication and provenance; earlier CC BY-NC-ND 4.0 permissions continue according to that license.
 
-**Athena Governance Architecture v0.3 Terminology Sheet v0.2**  
-**Status: Public review draft; external publication pending user approval.**
+**[Publication and Rights Record](./PUBLICATION_RECORD.md)** documents the editions, original file hashes, author attribution, and copyright policy applicable to each public edition.
 
-It should not be represented as an already published public standard or external Canon until that publication state changes through the applicable approval process.
+## Terminology and Document Status
+
+This public README and the author-approved Position Paper v0.5 use Athena's approved public terminology. Internal terminology sheets and working specifications retain their separate approval and publication statuses; an internal draft is not an additional public architecture definition.
 
 ## Internal Working Specifications
 
@@ -558,7 +554,7 @@ Current or recent activities include:
 - Expert Reviewer participation in the JRS AI-Assisted Records Validation Pilot;
 - participation in the AEGF Founding Circle;
 - engagement with the ITU Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA) preparation community; and
-- submission of **“Oversight Before Execution: Authority, Permission, and Risk-Proportionate Human Intervention in Athena Governance Architecture”** to the **AI CHAOS! Workshop at ACM HCOMP 2026**.
+- acceptance and remote presentation of **“Oversight Before Execution: Authority, Permission, and Risk-Proportionate Human Intervention in Athena Governance Architecture”** at the **AI CHAOS! Workshop at ACM HCOMP 2026** on September 27, 2026.
 
 Participation, submission, discussion, or membership does not imply endorsement, adoption, certification, or validation of Athena by the relevant organization.
 
@@ -585,15 +581,13 @@ Contact: **kidssuin@gmail.com**
 
 ---
 
-# License
+# Rights, Attribution, and Commercial Licensing
 
-Unless a specific file or asset states otherwise, materials in this repository are governed by the [`LICENSE`](./LICENSE) file.
+**Copyright (c) 2026 SungSoo In. All Rights Reserved** for new original protected expression in the expressly designated Position Paper v0.5, subject to earlier valid permissions. The edition-specific policy applies regardless of the platform on which this edition first appeared. Future editions identify their own applicable terms. See [LICENSE](./LICENSE).
 
-Current repository license:
+Earlier materials, including the historical Position Paper v0.3 and previously licensed repository expression, retain the CC BY-NC-ND 4.0 permissions previously validly granted to them. Those earlier rights are explained in [LICENSE](./LICENSE).
 
-**Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)**
-
-For commercial licensing, implementation, integration, or other use outside the applicable public-license terms, contact the author separately.
+The separate [Intellectual Property and Commercial Licensing Notice](./IP_NOTICE.md) records verified IP information, author attribution, non-public materials, and licensing inquiries. For research or commercial discussions, contact **kidssuin@gmail.com**.
 
 ---
 
