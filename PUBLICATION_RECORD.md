@@ -5,46 +5,62 @@
 **Official source repository:** https://github.com/Heomussi/Athena-Governance-Architecture  
 **Record date:** December 12, 2026
 
-This record identifies the public research editions, original files,
-publication chronology, and their copyright licensing history.
+This record identifies the public research editions, historical rights,
+unaltered approved files, and copyright-noticed distribution copies.
 
-| Public work | Document date / repository record | Status | Copyright terms |
+| Public work | Document / repository date | Status | Applicable notice |
 | --- | --- | --- | --- |
-| [Position Paper v0.3](./Athena_Governance_Architecture_Position_Paper_v0.3.pdf) | Added to this repository August 8, 2026 | Historical public edition | CC BY-NC-ND 4.0 as originally granted |
-| [Position Paper v0.5](./Athena_Position_Paper_v0.5_EN.pdf) | Author-approved edition dated December 10, 2026; added to this repository December 12, 2026 | Current author-approved public edition | Copyright (c) 2026 SungSoo In. All Rights Reserved, subject to rights previously granted in earlier material |
+| [Position Paper v0.3](./Athena_Governance_Architecture_Position_Paper_v0.3.pdf) | Repository commit August 8, 2026 | Historical public edition | Earlier CC BY-NC-ND 4.0 grant preserved |
+| [Position Paper v0.5, original PDF](./Athena_Position_Paper_v0.5_EN.pdf) | Author-approved document dated December 10, 2026; repository upload December 12, 2026 | Unaltered seven-page approved source | Original expression rights reserved subject to any earlier valid CC grants |
+| [Position Paper v0.5, rights-noticed PDF](./Athena_Position_Paper_v0.5_EN_RightsMarked.pdf) | Rights notice added December 12, 2026 | Current public distribution copy, eight pages | Copyright (c) 2026 SungSoo In; All Rights Reserved for new original expression, subject to earlier grants |
 
 ### Integrity identifiers
 
 **Position Paper v0.3**  
 Git blob SHA-1: `2dbc618c4856e67be0e053582c052e3c22391b1d`
 
-**Position Paper v0.5**  
+**Position Paper v0.5, unaltered approved source**  
 Git blob SHA-1: `a6bf1dbe4aec1f222722f0630a2ee16f35932390`  
 File SHA-256: `5e80b9faf69521ac7a06b69ed954fed441cf8cf4441d4c9229e7226eda0c7e36`  
 File size: 104,018 bytes; seven pages.
 
-### Version and license history
+**Position Paper v0.5, rights-noticed distribution copy**  
+Git blob SHA-1: `3debbd687885266cca66a22a0d92538806ec2b07`  
+File SHA-256: `5594611289ae2761bf968edc0d27a6a496f80ceaf86d547c7a5de3f688f80bcd`  
+File size: 109,457 bytes; eight pages.
 
-Athena Governance Architecture v0.3 identifies the architecture line;
-Position Paper v0.3 and Position Paper v0.5 identify distinct document editions.
+The distribution copy reproduces the original seven research pages without
+rewriting their text. It adds a short copyright/source footer and a final
+rights-and-source notice page. The approved original is retained separately
+so its original bytes and content-provenance data remain available.
 
-The former repository LICENSE applied CC BY-NC-ND 4.0 to eligible original
-publications. From December 12, 2026, the new LICENSE reserves rights
-in newly published original copyrightable material unless a file expressly
-specifies other terms. Previously granted CC permissions continue to apply
-to the material and versions validly licensed under that earlier notice.
+### Editions and copyright permissions
+
+Athena Governance Architecture v0.3 identifies the architecture line.
+Position Paper v0.3 and v0.5 are distinct document versions.
+
+The former repository LICENSE granted CC BY-NC-ND 4.0 permissions to
+eligible original material and versions. Those earlier licenses remain
+effective in the material and expression to which they were validly granted.
+
+The current [LICENSE](./LICENSE) expressly designates Position Paper v0.5
+as rights reserved for its new original copyrightable expression, whether
+the edition was initially distributed through GitHub or another channel.
+The accompanying rights-noticed PDF provides an identifiable copyright
+and source notice when the PDF is downloaded separately.
 
 See [LICENSE](./LICENSE) and [IP_NOTICE.md](./IP_NOTICE.md).
 
-### Patent filing
+### Patent application
 
-Certain technical aspects of Athena Governance Architecture were the
-subject of Republic of Korea patent application **10-2026-0245764**,
-filed November 30, 2026 by SungSoo In. Registration is pending.
+Specified technical aspects of Athena Governance Architecture were
+filed in the Republic of Korea on November 30, 2026,
+application **10-2026-0245764**, applicant and inventor SungSoo In.
+Registration is pending.
 
-### Source and citation
+### Source and attribution
 
-When referencing Athena's current publicly approved architecture-level
-description, use the full title of Position Paper v0.5, its edition and
-document date, SungSoo In as author, and the original file URL.
-Historical editions should be identified by their own versions and dates.
+When referencing the current author-approved public research position,
+identify the full paper title, Position Paper v0.5, its document date,
+SungSoo In as author, and the source URL. Historical editions should
+retain their own titles, versions and dates.
