@@ -506,7 +506,7 @@ Not every implementation specification has the same maturity or approval status.
 
 ## Current External Architecture Reference
 
-**Current distribution copy:** [Athena Governance Architecture: Numeric Checklists, Individual Judgment, and Bounded AI Participation, Position Paper v0.5](./Athena_Position_Paper_v0.5_EN_RightsMarked.pdf)  
+**Current distribution copy:** [Athena Governance Architecture: Numeric Checklists, Individual Judgment, and Bounded AI Participation, Position Paper v0.5](./Athena_Position_Paper_v0.5.pdf)  
 
 **Unaltered approved source PDF:** [Position Paper v0.5 (seven-page original)](./Athena_Position_Paper_v0.5_EN.pdf). The distribution copy adds copyright and source notices without rewriting the approved research text.
 Author-Approved External Edition, December 10, 2026. Original author: SungSoo In.

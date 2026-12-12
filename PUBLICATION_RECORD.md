@@ -12,7 +12,7 @@ unaltered approved files, and copyright-noticed distribution copies.
 | --- | --- | --- | --- |
 | [Position Paper v0.3](./Athena_Governance_Architecture_Position_Paper_v0.3.pdf) | Repository commit August 8, 2026 | Historical public edition | Earlier CC BY-NC-ND 4.0 grant preserved |
 | [Position Paper v0.5, original PDF](./Athena_Position_Paper_v0.5_EN.pdf) | Author-approved document dated December 10, 2026; repository upload December 12, 2026 | Unaltered seven-page approved source | Original expression rights reserved subject to any earlier valid CC grants |
-| [Position Paper v0.5, rights-noticed PDF](./Athena_Position_Paper_v0.5_EN_RightsMarked.pdf) | Rights notice added December 12, 2026 | Current public distribution copy, eight pages | Copyright (c) 2026 SungSoo In; All Rights Reserved for new original expression, subject to earlier grants |
+| [Position Paper v0.5, rights-noticed PDF](./Athena_Position_Paper_v0.5.pdf) | Rights notice added December 12, 2026 | Current public distribution copy, eight pages | Copyright (c) 2026 SungSoo In; All Rights Reserved for new original expression, subject to earlier grants |
 
 ### Integrity identifiers
 
