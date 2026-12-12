@@ -18,10 +18,13 @@ versions, and publication history to support attribution and provenance.
 
 ### 2. Current and historical publication permissions
 
-The repository [LICENSE](./LICENSE) reserves copyright in new original
-publications from December 12, 2026, unless file-specific terms provide
-otherwise. Previously published works and expressions validly licensed
-under CC BY-NC-ND 4.0 retain those existing license rights.
+The repository [LICENSE](./LICENSE) identifies rights-reserved
+publications by specific edition rather than solely by a repository
+upload date. The rights-reserved designation applies to original
+protected expression in Position Paper v0.5 regardless of its initial
+publication platform, subject to earlier valid permissions.
+Material and expressions validly licensed under CC BY-NC-ND 4.0
+retain those existing permissions.
 
 The current representative paper is:
 
@@ -30,6 +33,12 @@ Judgment, and Bounded AI Participation**
 Position Paper v0.5, Author-Approved External Edition  
 Author: SungSoo In | Document date: December 10, 2026
 
+- [Rights-noticed PDF for public distribution](./Athena_Position_Paper_v0.5_EN_RightsMarked.pdf)
+- [Unaltered seven-page author-approved source PDF](./Athena_Position_Paper_v0.5_EN.pdf)
+- [Version, integrity and licensing history](./PUBLICATION_RECORD.md)
+
+The rights-noticed distribution copy adds copyright and source
+information without rewriting the seven research pages.
 Separate permission can be requested to republish, translate, adapt,
 commercially reproduce or redistribute protected material where such
 permission is legally required. Publication of the research does not
