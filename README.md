@@ -8,6 +8,18 @@
 **Status:** Independent research and architecture-development project  
 **Current public Position Paper:** [v0.5, Author-Approved External Edition](./Athena_Position_Paper_v0.5.pdf) · December 10, 2026
 
+## Quick Navigation
+
+- [Read Position Paper v0.5](./Athena_Position_Paper_v0.5.pdf)
+- [Integrated Architecture](#integrated-architecture)
+- [Path A, B and C](#path-a-path-b-and-path-c)
+- [Human Deliberation and Controlled Re-entry](#authority-return-human-deliberation-and-controlled-re-entry)
+- [Governance Record and Case Handling](#governance-record-and-governed-case-handling)
+- [Research and External Engagement](#research-and-external-engagement)
+- [Publication and Rights Record](./PUBLICATION_RECORD.md)
+- [Author and Contact](#author)
+- [Rights and Licensing](#rights-attribution-and-commercial-licensing)
+
 Athena Governance Architecture combines numeric Domain-Specific Checklists, separate participant judgments and natural-language reasons, bounded AI participation, governance decision paths, human deliberation, Runtime Enforcement, and governed records and revision. Its **Authority → Permission** transition sets the bounds for consequential AI output and execution.
 
 Technical capability, model confidence, credentials, system access, prior success, or organizational convenience do not by themselves create substantive decision authority.
@@ -554,7 +566,7 @@ Current or recent activities include:
 - Expert Reviewer participation in the JRS AI-Assisted Records Validation Pilot;
 - participation in the AEGF Founding Circle;
 - engagement with the ITU Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA) preparation community; and
-- acceptance and remote presentation of **“Oversight Before Execution: Authority, Permission, and Risk-Proportionate Human Intervention in Athena Governance Architecture”** at the **AI CHAOS! Workshop at ACM HCOMP 2026** on September 27, 2026.
+- acceptance and remote presentation of **“Oversight Before Execution: Authority, Permission, and Risk-Proportionate Human Intervention in Athena Governance Architecture”** at the **[AI CHAOS! Workshop at ACM HCOMP 2026](https://sites.google.com/view/aichaos/hcomp-2026)** on September 27, 2026.
 
 Participation, submission, discussion, or membership does not imply endorsement, adoption, certification, or validation of Athena by the relevant organization.
 
