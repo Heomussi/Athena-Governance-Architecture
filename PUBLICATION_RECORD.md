@@ -8,6 +8,15 @@
 This record identifies the public research editions, historical rights,
 unaltered approved files, and copyright-noticed distribution copies.
 
+### Historical author-name continuity
+
+The previous repository LICENSE identified the copyright holder as
+`SungSoo (Heomu)`. This is the earlier public author name used by
+**SungSoo In**, originator and author of Athena Governance Architecture.
+The [original CC BY-NC-ND 4.0 LICENSE](./archive/licenses/LICENSE_CC_BY-NC-ND_4.0.txt)
+is preserved verbatim. The identification of the author across notices
+does not change the scope or validity of permissions previously granted.
+
 | Public work | Document / repository date | Status | Applicable notice |
 | --- | --- | --- | --- |
 | [Position Paper v0.3](./archive/position-papers/Athena_Governance_Architecture_Position_Paper_v0.3.pdf) | Repository commit August 8, 2026 | Historical public edition | Earlier CC BY-NC-ND 4.0 grant preserved |
